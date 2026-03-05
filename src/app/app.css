@@ -1,0 +1,17 @@
+.calculadora {
+  width: 300px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+input {
+  width: 120px;
+  margin: 10px;
+  padding: 5px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px;
+  width: 50px;
+}
